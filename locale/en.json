@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation folders",
+    "description": "Add named conversation folders inside each workspace in the sidebar. Create one from a workspace's ... menu, drag sessions into it, and use a folder's own ... menu to rename or delete it. Forking a session inside a folder keeps the child in that folder. Folders are view-only and never delete sessions."
+  }
+}
