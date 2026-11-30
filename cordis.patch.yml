@@ -1,3 +1,3 @@
 - insert:
     - id: conversation-folders
-      name: '@local/conversation-folders'
+      name: '@decxlr/dsh-conversation-folders'

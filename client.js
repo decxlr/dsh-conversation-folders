@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/conversation-folders',
+  id: '@decxlr/dsh-conversation-folders',
   factory(require) {
     const React = require('react')
     const h = React.createElement
